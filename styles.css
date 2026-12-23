@@ -436,3 +436,12 @@ main { min-width: 0; }
   .program-card { min-height: 205px; }
   a { color: inherit; }
 }
+
+/* Recruiter-facing refinements; preserve the existing visual system. */
+.availability { display: flex; align-items: center; gap: 10px; color: #d8fa5c; font-size: 13px; line-height: 1.5; margin: 0 0 18px; }
+.availability .status-dot { flex: 0 0 7px; }
+.case-note { margin-top: 16px; padding: 20px; border: 1px solid #8795ad66; border-radius: 12px; background: #101b35; color: #e2e8f0; }
+.case-note h3 { margin: 0 0 8px; font-size: 18px; color: #fff; }
+.case-note p { margin: 0; font-size: 14px; line-height: 1.7; }
+.education-line p + p { margin-top: 8px; }
+@media (max-width: 600px) { .case-note { padding: 16px; } .availability { font-size: 12px; } }
